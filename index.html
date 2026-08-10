@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Heloisa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+ 
+<body>
+  <div class="calculadora">
+<div class="tela-container">
+  <div id="historico"></div>
+  <input type="text" id="tela" readonly value="0">
+</div>
+ 
+    <div class="botoes">
+      <button data-op="Ac">Ac</button>
+      <button data-op="⌫">⌫</button>
+      <button data-op="/">/</button>
+      <button data-op="*">*</button>
+   
+  </div>
+ 
+<div class="metade">
+    <div class="botoes1">
+      <button data-num="7">7</button>
+      <button data-num="8">8</button>
+      <button data-num="9">9</button>
+      <button data-num="4">4</button>
+      <button data-num="5">5</button>
+      <button data-num="6">6</button>
+      <button data-num="1">1</button>
+      <button data-num="2">2</button>
+      <button data-num="3">3</button>
+      <div class="botoes3" >
+        <button id="zero" data-num="0">0</button>
+        <button id="ponto" data-num=".">.</button>
+      </div>
+    </div>
+ 
+   
+ 
+    <div class="botoes2">
+      <button id="m" data-op="-">-</button>
+      <button id="mais" data-op="+">+</button>
+      <button id="igual" data-op="=">=</button>
+    </div>
+ 
+ 
+   
+  </div>
+</div>
+ 
+ 
+ 
+  <script src="js/script.js"></script>
+</body>
+ 
+</html>
+ 
